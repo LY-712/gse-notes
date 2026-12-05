@@ -1,24 +1,27 @@
-本仓库的学习笔记（lectures/、glossary.md、README.md 的原创文字部分）
+本仓库的整理文字、知识点组织与自测题（lectures/、glossary.md、README.md 的原创部分）
 采用 Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) 许可。
 
 许可证全文：https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
-你可以自由地共享与演绎，但必须：
+你可以自由共享与演绎，但必须：
   - 署名（Attribution）
   - 非商业性使用（NonCommercial）
 
 ────────────────────────────────────────
-第三方内容声明
+来源与边界
 
-1. 课程讲义与幻灯片：© 蒋炎岩，依 CC BY-NC 4.0 发布。
-   来源：https://jyywiki.cn/GSE/2026/
+1. 课程材料：蒋炎岩《生成式软件工程》(2026 秋)
+   讲义 https://jyywiki.cn/GSE/2026/lectN.md
+   幻灯片 https://jyywiki.cn/GSE/2026/slidesN.html
+   课程主页 https://jyywiki.cn/GSE/2026/
+   上述材料 © 蒋炎岩，依 CC BY-NC 4.0 发布。
 
-2. 视频内容：B 站公开课程，版权归原作者所有。
+2. 视频：B 站课堂直播与回放，版权归原作者。
 
-3. 本笔记所依据的电子书文本由 VideoBook 流水线
-   (https://github.com/Luke-Evan/videobook) 从上述公开视频生成。
-   其中引用到的课程截图、讲义片段、幻灯片，版权均归各自权利人，
-   不在本仓库的 CC BY-NC 4.0 授权范围内。
+3. 本仓库的定位：只依据上述一手材料自行整理，**不摘录、不改写、不沿用**
+   任何第三方电子书、课程笔记整理稿的结构与内容。
 
-4. 本仓库为个人学习笔记，非商业用途；引用处保留署名。
-   原始材料的版权不因本仓库的整理而转移。
+4. 引用讲义原话处均标注出处；整理文字为原创，不是讲义的替代品。
+   如需完整内容，请直接阅读原始讲义。
+
+本仓库为个人学习笔记，非商业用途。
